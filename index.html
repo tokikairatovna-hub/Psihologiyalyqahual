@@ -1,0 +1,103 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>Eco Festivals - STEAM Lesson</title>
+<style>
+body {
+    font-family: Arial, sans-serif;
+    background: linear-gradient(to right, #a8edea, #fed6e3);
+    text-align: center;
+    margin: 0;
+    padding: 20px;
+}
+
+h1 {
+    margin-bottom: 30px;
+}
+
+.grid {
+    display: grid;
+    grid-template-columns: repeat(5, 1fr);
+    gap: 15px;
+    max-width: 800px;
+    margin: auto;
+}
+
+.card {
+    background: white;
+    border-radius: 15px;
+    padding: 20px;
+    font-size: 30px;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+.card:hover {
+    transform: scale(1.1);
+    background: #d4fcd4;
+}
+
+#wishBox {
+    margin-top: 30px;
+    font-size: 22px;
+    font-weight: bold;
+    color: #333;
+}
+</style>
+</head>
+
+<body>
+
+<h1>🌿 Eco Festivals – STEAM Lesson</h1>
+
+<div class="grid">
+    <div class="card" onclick="showWish(0)">🔬</div>
+    <div class="card" onclick="showWish(1)">💻</div>
+    <div class="card" onclick="showWish(2)">🛠</div>
+    <div class="card" onclick="showWish(3)">🎨</div>
+    <div class="card" onclick="showWish(4)">➗</div>
+
+    <div class="card" onclick="showWish(5)">🌱</div>
+    <div class="card" onclick="showWish(6)">🌍</div>
+    <div class="card" onclick="showWish(7)">♻️</div>
+    <div class="card" onclick="showWish(8)">☀️</div>
+    <div class="card" onclick="showWish(9)">💡</div>
+
+    <div class="card" onclick="showWish(10)">🚀</div>
+    <div class="card" onclick="showWish(11)">📐</div>
+    <div class="card" onclick="showWish(12)">🤖</div>
+    <div class="card" onclick="showWish(13)">🌸</div>
+    <div class="card" onclick="showWish(14)">⭐</div>
+</div>
+
+<div id="wishBox">Click an icon to get your STEAM wish ✨</div>
+
+<script>
+const wishes = [
+"Be curious like a scientist 🔬",
+"Be smart like a technologist 💻",
+"Be creative like an engineer 🛠",
+"Be imaginative like an artist 🎨",
+"Be logical like a mathematician ➗",
+
+"Care for nature 🌱",
+"Protect our planet 🌍",
+"Recycle and reuse ♻️",
+"Shine bright like the sun ☀️",
+"Think of new ideas 💡",
+
+"Reach for the stars 🚀",
+"Measure and explore 📐",
+"Innovate like a robot 🤖",
+"Grow and bloom 🌸",
+"Be confident and strong ⭐"
+];
+
+function showWish(index) {
+    document.getElementById("wishBox").innerText = wishes[index];
+}
+</script>
+
+</body>
+</html>
